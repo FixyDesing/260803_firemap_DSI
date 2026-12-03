@@ -1,12 +1,156 @@
 {
   "schemaversie": "1.0",
-  "opgehaald_utc": "2026-12-02T00:03:35Z",
-  "brondata_url": "https://api.effis.emergency.copernicus.eu/rest/2/burntareas/current?lastupdate__gte=2026-11-26T00%3A00%3A00&lastupdate__lte=2026-12-02T23%3A59%3A59&ordering=-lastupdate%2C-area_ha&limit=1000",
-  "venster_vanaf": "2026-11-26",
-  "venster_tot_en_met": "2026-12-02",
-  "aantal_records": 54,
+  "opgehaald_utc": "2026-12-03T05:21:19Z",
+  "brondata_url": "https://api.effis.emergency.copernicus.eu/rest/2/burntareas/current?lastupdate__gte=2026-11-27T00%3A00%3A00&lastupdate__lte=2026-12-03T23%3A59%3A59&ordering=-lastupdate%2C-area_ha&limit=1000",
+  "venster_vanaf": "2026-11-27",
+  "venster_tot_en_met": "2026-12-03",
+  "aantal_records": 51,
   "opmerking": "Compacte bronselectie zonder polygonen; de originele EFFIS-response bevat ook volledige brandperimeters.",
   "resultaten": [
+    {
+      "id": 871647,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -8.3818,
+          42.5019
+        ]
+      },
+      "country": "ES",
+      "countryful": "España",
+      "province": "Pontevedra",
+      "commune": "Cerdedo-Cotobade",
+      "firedate": "2026-11-05T00:00:00+01:00",
+      "area_ha": 6,
+      "lastupdate": "2026-12-02T15:16:09.616983+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871646,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -8.3922,
+          42.4929
+        ]
+      },
+      "country": "ES",
+      "countryful": "España",
+      "province": "Pontevedra",
+      "commune": "Cerdedo-Cotobade",
+      "firedate": "2026-11-05T10:59:00+01:00",
+      "area_ha": 12,
+      "lastupdate": "2026-12-02T15:15:30.149641+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871645,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -8.2645,
+          41.687
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Cávado",
+      "commune": "Chorense e Monte",
+      "firedate": "2026-11-05T00:00:00+01:00",
+      "area_ha": 1,
+      "lastupdate": "2026-12-02T15:08:30.943210+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871644,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -8.2267,
+          41.6849
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Cávado",
+      "commune": "Rio Caldo",
+      "firedate": "2026-11-05T00:00:00+01:00",
+      "area_ha": 20,
+      "lastupdate": "2026-12-02T15:08:07.718544+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871643,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -8.0673,
+          41.5801
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Ave",
+      "commune": "Rossas",
+      "firedate": "2026-11-04T02:45:00+01:00",
+      "area_ha": 4,
+      "lastupdate": "2026-12-02T15:05:35.469069+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871642,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -8.0586,
+          41.5352
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Ave",
+      "commune": "Moreira do Rei e Várzea Cova",
+      "firedate": "2026-11-04T21:03:00+01:00",
+      "area_ha": 41,
+      "lastupdate": "2026-12-02T15:04:49.013218+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871641,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -3.702,
+          37.0324
+        ]
+      },
+      "country": "ES",
+      "countryful": "España",
+      "province": "Granada",
+      "commune": "Padul",
+      "firedate": "2026-12-01T10:25:00+01:00",
+      "area_ha": 5,
+      "lastupdate": "2026-12-02T13:48:08.883805+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871640,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -7.902,
+          41.7245
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Alto Tâmega",
+      "commune": "Vila da Ponte",
+      "firedate": "2026-11-11T00:00:00+01:00",
+      "area_ha": 3,
+      "lastupdate": "2026-12-02T09:05:03.988842+01:00",
+      "lastfiredate": {}
+    },
     {
       "id": 871639,
       "centroid": {
@@ -336,8 +480,8 @@
       "centroid": {
         "type": "Point",
         "coordinates": [
-          -8.0368,
-          41.6402
+          -8.0375,
+          41.6405
         ]
       },
       "country": "PT",
@@ -345,7 +489,7 @@
       "province": "Ave",
       "commune": "Ruivães e Campos",
       "firedate": "2026-11-04T12:27:00+01:00",
-      "area_ha": 24,
+      "area_ha": 36,
       "lastupdate": "2026-11-30T08:40:03.768608+01:00",
       "lastfiredate": {}
     },
@@ -570,8 +714,8 @@
       "centroid": {
         "type": "Point",
         "coordinates": [
-          -8.2052,
-          42.0425
+          -8.2051,
+          42.043
         ]
       },
       "country": "PT",
@@ -579,7 +723,7 @@
       "province": "Alto Minho",
       "commune": "Castro Laboreiro e Lamas de Mouro",
       "firedate": "2026-11-06T03:04:00+01:00",
-      "area_ha": 5,
+      "area_ha": 8,
       "lastupdate": "2026-11-30T08:21:49.654161+01:00",
       "lastfiredate": {}
     },
@@ -779,204 +923,6 @@
       "firedate": "2026-11-05T13:03:00+01:00",
       "area_ha": 54,
       "lastupdate": "2026-11-27T07:43:22.983732+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871596,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          15.1705,
-          32.0217
-        ]
-      },
-      "country": "LY",
-      "countryful": "Libya",
-      "province": "N.A.",
-      "commune": "N.A.",
-      "firedate": "2026-11-02T12:18:00+01:00",
-      "area_ha": 3,
-      "lastupdate": "2026-11-26T11:23:29.599025+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871595,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          13.8639,
-          37.8374
-        ]
-      },
-      "country": "IT",
-      "countryful": "Italia",
-      "province": "Palermo",
-      "commune": "Sclafani Bagni",
-      "firedate": "2026-11-24T12:06:00+01:00",
-      "area_ha": 8,
-      "lastupdate": "2026-11-26T11:17:45.474662+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871594,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          4.8119,
-          36.5964
-        ]
-      },
-      "country": "DZ",
-      "countryful": "Algeria",
-      "province": "N.A.",
-      "commune": "N.A.",
-      "firedate": "2026-11-19T13:40:00+01:00",
-      "area_ha": 7,
-      "lastupdate": "2026-11-26T11:01:58.917524+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871593,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          4.6181,
-          36.4294
-        ]
-      },
-      "country": "DZ",
-      "countryful": "Algeria",
-      "province": "N.A.",
-      "commune": "N.A.",
-      "firedate": "2026-11-21T13:03:00+01:00",
-      "area_ha": 4,
-      "lastupdate": "2026-11-26T11:00:32.797546+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871592,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          3.7717,
-          36.8333
-        ]
-      },
-      "country": "DZ",
-      "countryful": "Algeria",
-      "province": "N.A.",
-      "commune": "N.A.",
-      "firedate": "2026-11-24T12:08:00+01:00",
-      "area_ha": 1,
-      "lastupdate": "2026-11-26T10:58:45.620889+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871591,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          3.9267,
-          36.4508
-        ]
-      },
-      "country": "DZ",
-      "countryful": "Algeria",
-      "province": "N.A.",
-      "commune": "N.A.",
-      "firedate": "2026-11-21T13:03:00+01:00",
-      "area_ha": 3,
-      "lastupdate": "2026-11-26T10:57:55.509104+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871590,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          3.9292,
-          36.448
-        ]
-      },
-      "country": "DZ",
-      "countryful": "Algeria",
-      "province": "N.A.",
-      "commune": "N.A.",
-      "firedate": "2026-11-21T13:03:00+01:00",
-      "area_ha": 2,
-      "lastupdate": "2026-11-26T10:57:55.509104+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871588,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          6.659,
-          36.7794
-        ]
-      },
-      "country": "DZ",
-      "countryful": "Algeria",
-      "province": "N.A.",
-      "commune": "N.A.",
-      "firedate": "2026-11-18T13:01:00+01:00",
-      "area_ha": 3,
-      "lastupdate": "2026-11-26T10:52:54.292393+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871589,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          -0.1889,
-          41.1687
-        ]
-      },
-      "country": "ES",
-      "countryful": "España",
-      "province": "Teruel",
-      "commune": "Alcañiz",
-      "firedate": "2026-11-23T09:13:00+01:00",
-      "area_ha": 0,
-      "lastupdate": "2026-11-26T10:52:54.292393+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871587,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          25.8998,
-          39.2363
-        ]
-      },
-      "country": "EL",
-      "countryful": "Ελλάδα ",
-      "province": "Λέσβος, Λήμνος",
-      "commune": "Τοπική Κοινότητα Σιγρίου",
-      "firedate": "2026-11-19T00:00:00+01:00",
-      "area_ha": 12,
-      "lastupdate": "2026-11-26T09:24:28.003825+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871586,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          -1.7375,
-          41.7738
-        ]
-      },
-      "country": "ES",
-      "countryful": "España",
-      "province": "Zaragoza",
-      "commune": "Añón de Moncayo",
-      "firedate": "2026-11-19T00:00:00+01:00",
-      "area_ha": 7,
-      "lastupdate": "2026-11-26T08:54:42.465987+01:00",
       "lastfiredate": {}
     }
   ]
