@@ -1,12 +1,516 @@
 {
   "schemaversie": "1.0",
-  "opgehaald_utc": "2026-12-08T16:57:32Z",
-  "brondata_url": "https://api.effis.emergency.copernicus.eu/rest/2/burntareas/current?lastupdate__gte=2026-12-02T00%3A00%3A00&lastupdate__lte=2026-12-08T23%3A59%3A59&ordering=-lastupdate%2C-area_ha&limit=1000",
-  "venster_vanaf": "2026-12-02",
-  "venster_tot_en_met": "2026-12-08",
-  "aantal_records": 50,
+  "opgehaald_utc": "2026-12-09T19:10:47Z",
+  "brondata_url": "https://api.effis.emergency.copernicus.eu/rest/2/burntareas/current?lastupdate__gte=2026-12-03T00%3A00%3A00&lastupdate__lte=2026-12-09T23%3A59%3A59&ordering=-lastupdate%2C-area_ha&limit=1000",
+  "venster_vanaf": "2026-12-03",
+  "venster_tot_en_met": "2026-12-09",
+  "aantal_records": 70,
   "opmerking": "Compacte bronselectie zonder polygonen; de originele EFFIS-response bevat ook volledige brandperimeters.",
   "resultaten": [
+    {
+      "id": 871721,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          19.7496,
+          41.0573
+        ]
+      },
+      "country": "AL",
+      "countryful": "Shqipëria",
+      "province": "Elbasan",
+      "commune": "Peqin",
+      "firedate": "2026-12-02T00:00:00+01:00",
+      "area_ha": 11,
+      "lastupdate": "2026-12-09T13:27:05.002743+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871720,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          17.1826,
+          43.8008
+        ]
+      },
+      "country": "BA",
+      "countryful": "Bosnia and Herzegovina",
+      "province": "Tomislavgrad",
+      "commune": "N.A.",
+      "firedate": "2026-12-07T11:23:00+01:00",
+      "area_ha": 43,
+      "lastupdate": "2026-12-09T13:25:56.672194+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871719,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          18.0323,
+          43.2999
+        ]
+      },
+      "country": "BA",
+      "countryful": "Bosnia and Herzegovina",
+      "province": "Nevesinje",
+      "commune": "N.A.",
+      "firedate": "2026-12-08T20:21:00+01:00",
+      "area_ha": 96,
+      "lastupdate": "2026-12-09T13:25:11.187772+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871718,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          18.583,
+          42.6158
+        ]
+      },
+      "country": "ME",
+      "countryful": "Црна Гора",
+      "province": "Црна Гора",
+      "commune": "N.A.",
+      "firedate": "2026-12-06T12:25:00+01:00",
+      "area_ha": 7,
+      "lastupdate": "2026-12-09T13:23:39.538747+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871717,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          8.9955,
+          42.2488
+        ]
+      },
+      "country": "FR",
+      "countryful": "France",
+      "province": "Haute-Corse",
+      "commune": "Casamaccioli",
+      "firedate": "2026-12-07T12:08:00+01:00",
+      "area_ha": 2,
+      "lastupdate": "2026-12-09T13:17:58.237381+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871716,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          9.125,
+          42.0047
+        ]
+      },
+      "country": "FR",
+      "countryful": "France",
+      "province": "Corse-du-Sud",
+      "commune": "Bastelica",
+      "firedate": "2026-12-02T00:00:00+01:00",
+      "area_ha": 2,
+      "lastupdate": "2026-12-09T13:17:34.243918+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871715,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          13.3578,
+          37.3621
+        ]
+      },
+      "country": "IT",
+      "countryful": "Italia",
+      "province": "Agrigento",
+      "commune": "Siculiana",
+      "firedate": "2026-12-06T11:42:00+01:00",
+      "area_ha": 3,
+      "lastupdate": "2026-12-09T13:16:41.321656+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871714,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          13.6349,
+          41.3876
+        ]
+      },
+      "country": "IT",
+      "countryful": "Italia",
+      "province": "Frosinone",
+      "commune": "Esperia",
+      "firedate": "2026-12-06T20:35:00+01:00",
+      "area_ha": 21,
+      "lastupdate": "2026-12-09T13:15:29.907038+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871713,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          6.3239,
+          58.5072
+        ]
+      },
+      "country": "NO",
+      "countryful": "Norge",
+      "province": "Rogaland",
+      "commune": "Lund",
+      "firedate": "2026-11-26T13:16:00+01:00",
+      "area_ha": 11,
+      "lastupdate": "2026-12-09T08:55:48.643150+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871712,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          25.9075,
+          39.2253
+        ]
+      },
+      "country": "EL",
+      "countryful": "Ελλάδα ",
+      "province": "Λέσβος, Λήμνος",
+      "commune": "Τοπική Κοινότητα Σιγρίου",
+      "firedate": "2026-11-30T00:00:00+01:00",
+      "area_ha": 5,
+      "lastupdate": "2026-12-09T08:48:49.039253+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871711,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          25.8806,
+          39.2167
+        ]
+      },
+      "country": "EL",
+      "countryful": "Ελλάδα ",
+      "province": "Λέσβος, Λήμνος",
+      "commune": "Τοπική Κοινότητα Σιγρίου",
+      "firedate": "2026-11-30T00:00:00+01:00",
+      "area_ha": 8,
+      "lastupdate": "2026-12-09T08:48:10.026722+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871710,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          21.81,
+          37.1135
+        ]
+      },
+      "country": "EL",
+      "countryful": "Ελλάδα ",
+      "province": "Λακωνία, Μεσσηνία",
+      "commune": "Τοπική Κοινότητα Πλατανόβρυσης",
+      "firedate": "2026-12-08T11:46:00+01:00",
+      "area_ha": 1,
+      "lastupdate": "2026-12-09T08:46:22.227776+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871709,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          20.5672,
+          40.0094
+        ]
+      },
+      "country": "EL",
+      "countryful": "Ελλάδα ",
+      "province": "Ιωάννινα",
+      "commune": "Τοπική Κοινότητα Κεφαλοβρύσου",
+      "firedate": "2026-12-06T00:20:00+01:00",
+      "area_ha": 15,
+      "lastupdate": "2026-12-09T08:45:13.514671+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871708,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          20.2324,
+          40.6142
+        ]
+      },
+      "country": "AL",
+      "countryful": "Shqipëria",
+      "province": "Berat",
+      "commune": "Skrapar",
+      "firedate": "2026-12-04T09:44:40.270000+01:00",
+      "area_ha": 15,
+      "lastupdate": "2026-12-09T08:44:45.952263+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871707,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          20.1974,
+          40.6145
+        ]
+      },
+      "country": "AL",
+      "countryful": "Shqipëria",
+      "province": "Berat",
+      "commune": "Skrapar",
+      "firedate": "2026-12-04T10:40:00+01:00",
+      "area_ha": 18,
+      "lastupdate": "2026-12-09T08:44:17.100938+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871706,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          19.5378,
+          41.9371
+        ]
+      },
+      "country": "AL",
+      "countryful": "Shqipëria",
+      "province": "Shkodër",
+      "commune": "Vau i Dejës",
+      "firedate": "2026-12-06T10:47:00+01:00",
+      "area_ha": 2,
+      "lastupdate": "2026-12-09T08:43:50.332984+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871705,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          20.1249,
+          41.7598
+        ]
+      },
+      "country": "AL",
+      "countryful": "Shqipëria",
+      "province": "Lezhë",
+      "commune": "Mirditë",
+      "firedate": "2026-12-05T11:04:00+01:00",
+      "area_ha": 174,
+      "lastupdate": "2026-12-09T08:43:24.056058+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871704,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          18.8911,
+          42.5686
+        ]
+      },
+      "country": "ME",
+      "countryful": "Црна Гора",
+      "province": "Црна Гора",
+      "commune": "N.A.",
+      "firedate": "2026-12-05T19:59:00+01:00",
+      "area_ha": 33,
+      "lastupdate": "2026-12-09T08:42:02.487278+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871703,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          18.7606,
+          42.5212
+        ]
+      },
+      "country": "ME",
+      "countryful": "Црна Гора",
+      "province": "Црна Гора",
+      "commune": "N.A.",
+      "firedate": "2026-12-05T12:01:00+01:00",
+      "area_ha": 8,
+      "lastupdate": "2026-12-09T08:41:39.548118+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871702,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          18.7366,
+          42.5616
+        ]
+      },
+      "country": "ME",
+      "countryful": "Црна Гора",
+      "province": "Црна Гора",
+      "commune": "N.A.",
+      "firedate": "2026-12-05T12:01:00+01:00",
+      "area_ha": 3,
+      "lastupdate": "2026-12-09T08:41:27.196843+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871701,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          18.3609,
+          43.2673
+        ]
+      },
+      "country": "BA",
+      "countryful": "Bosnia and Herzegovina",
+      "province": "Gacko",
+      "commune": "N.A.",
+      "firedate": "2026-12-05T19:59:00+01:00",
+      "area_ha": 96,
+      "lastupdate": "2026-12-09T08:38:03.317231+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871700,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          17.1706,
+          43.7881
+        ]
+      },
+      "country": "BA",
+      "countryful": "Bosnia and Herzegovina",
+      "province": "Tomislavgrad",
+      "commune": "N.A.",
+      "firedate": "2026-12-06T10:47:00+01:00",
+      "area_ha": 21,
+      "lastupdate": "2026-12-09T08:37:16.203656+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871699,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          3.6968,
+          44.4065
+        ]
+      },
+      "country": "FR",
+      "countryful": "France",
+      "province": "Lozère",
+      "commune": "Pont de Montvert - Sud Mont Lozère",
+      "firedate": "2026-12-07T12:08:00+01:00",
+      "area_ha": 3,
+      "lastupdate": "2026-12-09T08:34:05.016008+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871698,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          3.7236,
+          44.3992
+        ]
+      },
+      "country": "FR",
+      "countryful": "France",
+      "province": "Lozère",
+      "commune": "Pont de Montvert - Sud Mont Lozère",
+      "firedate": "2026-12-02T00:00:00+01:00",
+      "area_ha": 11,
+      "lastupdate": "2026-12-09T08:33:17.566269+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871697,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          3.7308,
+          44.4033
+        ]
+      },
+      "country": "FR",
+      "countryful": "France",
+      "province": "Lozère",
+      "commune": "Pont de Montvert - Sud Mont Lozère",
+      "firedate": "2026-12-02T00:00:00+01:00",
+      "area_ha": 4,
+      "lastupdate": "2026-12-09T08:32:38.344929+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871696,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          3.8316,
+          44.3767
+        ]
+      },
+      "country": "FR",
+      "countryful": "France",
+      "province": "Lozère",
+      "commune": "Pont de Montvert - Sud Mont Lozère",
+      "firedate": "2026-12-07T11:25:00+01:00",
+      "area_ha": 2,
+      "lastupdate": "2026-12-09T08:32:04.197567+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871695,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          3.4886,
+          44.0259
+        ]
+      },
+      "country": "FR",
+      "countryful": "France",
+      "province": "Gard",
+      "commune": "Arrigas",
+      "firedate": "2026-12-07T11:25:00+01:00",
+      "area_ha": 5,
+      "lastupdate": "2026-12-09T08:31:32.326951+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871694,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -0.3485,
+          43.0171
+        ]
+      },
+      "country": "FR",
+      "countryful": "France",
+      "province": "Pyrénées-Atlantiques",
+      "commune": "Louvie-Soubiron",
+      "firedate": "2026-12-07T12:08:00+01:00",
+      "area_ha": 25,
+      "lastupdate": "2026-12-09T08:30:36.734324+01:00",
+      "lastfiredate": {}
+    },
     {
       "id": 871690,
       "centroid": {
@@ -44,12 +548,12 @@
       "lastfiredate": {}
     },
     {
-      "id": 871693,
+      "id": 871692,
       "centroid": {
         "type": "Point",
         "coordinates": [
-          10.1772,
-          44.3078
+          10.1775,
+          44.3094
         ]
       },
       "country": "IT",
@@ -62,12 +566,12 @@
       "lastfiredate": {}
     },
     {
-      "id": 871692,
+      "id": 871693,
       "centroid": {
         "type": "Point",
         "coordinates": [
-          10.1775,
-          44.3094
+          10.1772,
+          44.3078
         ]
       },
       "country": "IT",
@@ -228,8 +732,8 @@
       "centroid": {
         "type": "Point",
         "coordinates": [
-          18.2912,
-          42.8527
+          18.3004,
+          42.8402
         ]
       },
       "country": "BA",
@@ -237,7 +741,7 @@
       "province": "Trebinje",
       "commune": "N.A.",
       "firedate": "2026-12-01T20:03:00+01:00",
-      "area_ha": 349,
+      "area_ha": 844,
       "lastupdate": "2026-12-04T15:02:56.312417+01:00",
       "lastfiredate": {}
     },
@@ -761,150 +1265,6 @@
       "firedate": "2026-10-03T09:43:00+02:00",
       "area_ha": 35,
       "lastupdate": "2026-12-03T08:34:15.883398+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871647,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          -8.3818,
-          42.5019
-        ]
-      },
-      "country": "ES",
-      "countryful": "España",
-      "province": "Pontevedra",
-      "commune": "Cerdedo-Cotobade",
-      "firedate": "2026-11-05T00:00:00+01:00",
-      "area_ha": 6,
-      "lastupdate": "2026-12-02T15:16:09.616983+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871646,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          -8.3922,
-          42.4929
-        ]
-      },
-      "country": "ES",
-      "countryful": "España",
-      "province": "Pontevedra",
-      "commune": "Cerdedo-Cotobade",
-      "firedate": "2026-11-05T10:59:00+01:00",
-      "area_ha": 12,
-      "lastupdate": "2026-12-02T15:15:30.149641+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871645,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          -8.2645,
-          41.687
-        ]
-      },
-      "country": "PT",
-      "countryful": "Portugal",
-      "province": "Cávado",
-      "commune": "Chorense e Monte",
-      "firedate": "2026-11-05T00:00:00+01:00",
-      "area_ha": 1,
-      "lastupdate": "2026-12-02T15:08:30.943210+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871644,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          -8.2267,
-          41.6849
-        ]
-      },
-      "country": "PT",
-      "countryful": "Portugal",
-      "province": "Cávado",
-      "commune": "Rio Caldo",
-      "firedate": "2026-11-05T00:00:00+01:00",
-      "area_ha": 20,
-      "lastupdate": "2026-12-02T15:08:07.718544+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871643,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          -8.0673,
-          41.5801
-        ]
-      },
-      "country": "PT",
-      "countryful": "Portugal",
-      "province": "Ave",
-      "commune": "Rossas",
-      "firedate": "2026-11-04T02:45:00+01:00",
-      "area_ha": 4,
-      "lastupdate": "2026-12-02T15:05:35.469069+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871642,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          -8.0586,
-          41.5352
-        ]
-      },
-      "country": "PT",
-      "countryful": "Portugal",
-      "province": "Ave",
-      "commune": "Moreira do Rei e Várzea Cova",
-      "firedate": "2026-11-04T21:03:00+01:00",
-      "area_ha": 41,
-      "lastupdate": "2026-12-02T15:04:49.013218+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871641,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          -3.7035,
-          37.0316
-        ]
-      },
-      "country": "ES",
-      "countryful": "España",
-      "province": "Granada",
-      "commune": "Padul",
-      "firedate": "2026-12-01T10:25:00+01:00",
-      "area_ha": 17,
-      "lastupdate": "2026-12-02T13:48:08.883805+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871640,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          -7.902,
-          41.7245
-        ]
-      },
-      "country": "PT",
-      "countryful": "Portugal",
-      "province": "Alto Tâmega",
-      "commune": "Vila da Ponte",
-      "firedate": "2026-11-11T00:00:00+01:00",
-      "area_ha": 3,
-      "lastupdate": "2026-12-02T09:05:03.988842+01:00",
       "lastfiredate": {}
     }
   ]
