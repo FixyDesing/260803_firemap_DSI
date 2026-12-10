@@ -1,12 +1,534 @@
 {
   "schemaversie": "1.0",
-  "opgehaald_utc": "2026-12-09T19:10:47Z",
-  "brondata_url": "https://api.effis.emergency.copernicus.eu/rest/2/burntareas/current?lastupdate__gte=2026-12-03T00%3A00%3A00&lastupdate__lte=2026-12-09T23%3A59%3A59&ordering=-lastupdate%2C-area_ha&limit=1000",
-  "venster_vanaf": "2026-12-03",
-  "venster_tot_en_met": "2026-12-09",
-  "aantal_records": 70,
+  "opgehaald_utc": "2026-12-10T21:05:30Z",
+  "brondata_url": "https://api.effis.emergency.copernicus.eu/rest/2/burntareas/current?lastupdate__gte=2026-12-04T00%3A00%3A00&lastupdate__lte=2026-12-10T23%3A59%3A59&ordering=-lastupdate%2C-area_ha&limit=1000",
+  "venster_vanaf": "2026-12-04",
+  "venster_tot_en_met": "2026-12-10",
+  "aantal_records": 88,
   "opmerking": "Compacte bronselectie zonder polygonen; de originele EFFIS-response bevat ook volledige brandperimeters.",
   "resultaten": [
+    {
+      "id": 871748,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          19.7496,
+          41.0574
+        ]
+      },
+      "country": "AL",
+      "countryful": "Shqipëria",
+      "province": "Elbasan",
+      "commune": "Peqin",
+      "firedate": "2026-12-05T12:01:00+01:00",
+      "area_ha": 14,
+      "lastupdate": "2026-12-10T14:42:39.185811+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871749,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          20.3105,
+          40.955
+        ]
+      },
+      "country": "AL",
+      "countryful": "Shqipëria",
+      "province": "Elbasan",
+      "commune": "Elbasan",
+      "firedate": "2026-12-04T12:21:00+01:00",
+      "area_ha": 10,
+      "lastupdate": "2026-12-10T14:42:39.185811+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871750,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -8.1172,
+          41.0179
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Tâmega e Sousa",
+      "commune": "Nespereira",
+      "firedate": "2026-12-08T22:02:00+01:00",
+      "area_ha": 7,
+      "lastupdate": "2026-12-10T14:42:39.185811+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871747,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -8.0594,
+          41.5647
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Ave",
+      "commune": "Bucos",
+      "firedate": "2026-11-30T00:00:00+01:00",
+      "area_ha": 32,
+      "lastupdate": "2026-12-10T11:33:15.226641+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871746,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -8.2336,
+          41.7586
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Cávado",
+      "commune": "Cibões e Brufe",
+      "firedate": "2026-12-03T00:00:00+01:00",
+      "area_ha": 3,
+      "lastupdate": "2026-12-10T11:32:17.827053+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871745,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -5.9762,
+          42.8648
+        ]
+      },
+      "country": "ES",
+      "countryful": "España",
+      "province": "León",
+      "commune": "Riello",
+      "firedate": "2026-12-03T00:00:00+01:00",
+      "area_ha": 35,
+      "lastupdate": "2026-12-10T11:30:33.065544+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871744,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          9.0156,
+          46.133
+        ]
+      },
+      "country": "CH",
+      "countryful": "Schweiz/Suisse/Svizzera",
+      "province": "Ticino",
+      "commune": "Isone",
+      "firedate": "2026-12-04T12:23:00+01:00",
+      "area_ha": 11,
+      "lastupdate": "2026-12-10T11:27:40.234240+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871743,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          18.4162,
+          42.9974
+        ]
+      },
+      "country": "BA",
+      "countryful": "Bosnia and Herzegovina",
+      "province": "Bileća",
+      "commune": "N.A.",
+      "firedate": "2026-12-09T10:47:00+01:00",
+      "area_ha": 34,
+      "lastupdate": "2026-12-10T09:25:05.184299+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871742,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -0.3599,
+          43.0161
+        ]
+      },
+      "country": "FR",
+      "countryful": "France",
+      "province": "Pyrénées-Atlantiques",
+      "commune": "Louvie-Soubiron",
+      "firedate": "2026-12-07T12:08:00+01:00",
+      "area_ha": 9,
+      "lastupdate": "2026-12-10T09:21:23.138426+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871741,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -0.3552,
+          43.0191
+        ]
+      },
+      "country": "FR",
+      "countryful": "France",
+      "province": "Pyrénées-Atlantiques",
+      "commune": "Louvie-Soubiron",
+      "firedate": "2026-12-07T12:08:00+01:00",
+      "area_ha": 2,
+      "lastupdate": "2026-12-10T09:20:56.221022+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871740,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -3.485,
+          37.1892
+        ]
+      },
+      "country": "ES",
+      "countryful": "España",
+      "province": "Granada",
+      "commune": "Dúdar",
+      "firedate": "2026-12-04T00:00:00+01:00",
+      "area_ha": 5,
+      "lastupdate": "2026-12-10T09:18:44.820486+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871739,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -7.7302,
+          38.5037
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Alentejo Central",
+      "commune": "São Manços e São Vicente do Pigeiro",
+      "firedate": "2026-12-09T13:10:00+01:00",
+      "area_ha": 0,
+      "lastupdate": "2026-12-10T09:17:34.327212+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871738,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -7.2503,
+          38.8274
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Alentejo Central",
+      "commune": "Ciladas",
+      "firedate": "2026-12-08T10:43:00+01:00",
+      "area_ha": 6,
+      "lastupdate": "2026-12-10T09:17:15.511983+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871737,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -8.1522,
+          40.1039
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Região de Coimbra",
+      "commune": "Góis",
+      "firedate": "2026-12-09T12:27:00+01:00",
+      "area_ha": 0,
+      "lastupdate": "2026-12-10T09:16:37.891714+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871736,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -7.7216,
+          40.3362
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Beiras e Serra da Estrela",
+      "commune": "Vide e Cabeça",
+      "firedate": "2026-12-09T13:10:00+01:00",
+      "area_ha": 1,
+      "lastupdate": "2026-12-10T09:16:19.421231+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871735,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -8.1319,
+          40.8055
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Viseu Dão Lafões",
+      "commune": "Santa Cruz da Trapa e São Cristóvão de Lafões",
+      "firedate": "2026-12-08T12:46:00+01:00",
+      "area_ha": 1,
+      "lastupdate": "2026-12-10T09:15:55.011628+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871734,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -8.0479,
+          40.9574
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Viseu Dão Lafões",
+      "commune": "Parada de Ester e Ester",
+      "firedate": "2026-12-08T13:27:00+01:00",
+      "area_ha": 8,
+      "lastupdate": "2026-12-10T09:14:28.532680+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871733,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -7.8837,
+          41.2328
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Tâmega e Sousa",
+      "commune": "Teixeira e Teixeiró",
+      "firedate": "2026-12-07T11:08:00+01:00",
+      "area_ha": 4,
+      "lastupdate": "2026-12-10T08:51:42.181743+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871732,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -7.8993,
+          41.2389
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Tâmega e Sousa",
+      "commune": "Teixeira e Teixeiró",
+      "firedate": "2026-12-07T11:08:00+01:00",
+      "area_ha": 9,
+      "lastupdate": "2026-12-10T08:50:27.481165+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871731,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -7.9066,
+          41.2439
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Tâmega e Sousa",
+      "commune": "Ansiães",
+      "firedate": "2026-12-07T14:46:00+01:00",
+      "area_ha": 36,
+      "lastupdate": "2026-12-10T08:01:17.561399+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871730,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -7.9453,
+          41.3139
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Tâmega e Sousa",
+      "commune": "Olo e Canadelo",
+      "firedate": "2026-12-07T14:46:00+01:00",
+      "area_ha": 6,
+      "lastupdate": "2026-12-10T08:00:39.152409+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871729,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -6.6674,
+          42.3109
+        ]
+      },
+      "country": "ES",
+      "countryful": "España",
+      "province": "León",
+      "commune": "Benuza",
+      "firedate": "2026-12-07T13:05:00+01:00",
+      "area_ha": 19,
+      "lastupdate": "2026-12-10T07:59:29.443737+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871728,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -8.8179,
+          43.1366
+        ]
+      },
+      "country": "ES",
+      "countryful": "España",
+      "province": "A Coruña",
+      "commune": "Coristanco",
+      "firedate": "2026-12-09T00:00:00+01:00",
+      "area_ha": 2,
+      "lastupdate": "2026-12-10T07:53:34.369262+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871727,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -8.8014,
+          43.1368
+        ]
+      },
+      "country": "ES",
+      "countryful": "España",
+      "province": "A Coruña",
+      "commune": "Coristanco",
+      "firedate": "2026-12-02T00:00:00+01:00",
+      "area_ha": 5,
+      "lastupdate": "2026-12-10T07:53:14.533744+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871726,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -5.4569,
+          43.3058
+        ]
+      },
+      "country": "ES",
+      "countryful": "España",
+      "province": "Asturias",
+      "commune": "Piloña",
+      "firedate": "2026-12-09T12:27:00+01:00",
+      "area_ha": 5,
+      "lastupdate": "2026-12-10T07:52:27.716136+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871725,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -6.0589,
+          43.0417
+        ]
+      },
+      "country": "ES",
+      "countryful": "España",
+      "province": "León",
+      "commune": "San Emiliano",
+      "firedate": "2026-12-06T00:00:00+01:00",
+      "area_ha": 6,
+      "lastupdate": "2026-12-10T07:51:31.865435+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871724,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -6.1769,
+          43.0103
+        ]
+      },
+      "country": "ES",
+      "countryful": "España",
+      "province": "León",
+      "commune": "Cabrillanes",
+      "firedate": "2026-12-06T13:22:00+01:00",
+      "area_ha": 6,
+      "lastupdate": "2026-12-10T07:50:54.309928+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871723,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -7.9131,
+          41.8405
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Alto Tâmega",
+      "commune": "Sezelhe e Covelães",
+      "firedate": "2026-12-08T12:46:00+01:00",
+      "area_ha": 12,
+      "lastupdate": "2026-12-10T07:50:17.456613+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871722,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -7.9493,
+          41.8755
+        ]
+      },
+      "country": "ES",
+      "countryful": "España",
+      "province": "Ourense",
+      "commune": "Muíños",
+      "firedate": "2026-12-09T00:00:00+01:00",
+      "area_ha": 2,
+      "lastupdate": "2026-12-10T07:49:51.328336+01:00",
+      "lastfiredate": {}
+    },
     {
       "id": 871721,
       "centroid": {
@@ -548,12 +1070,12 @@
       "lastfiredate": {}
     },
     {
-      "id": 871692,
+      "id": 871693,
       "centroid": {
         "type": "Point",
         "coordinates": [
-          10.1775,
-          44.3094
+          10.1772,
+          44.3078
         ]
       },
       "country": "IT",
@@ -566,12 +1088,12 @@
       "lastfiredate": {}
     },
     {
-      "id": 871693,
+      "id": 871692,
       "centroid": {
         "type": "Point",
         "coordinates": [
-          10.1772,
-          44.3078
+          10.1775,
+          44.3094
         ]
       },
       "country": "IT",
@@ -894,8 +1416,8 @@
       "centroid": {
         "type": "Point",
         "coordinates": [
-          -7.8948,
-          41.2037
+          -7.8931,
+          41.2012
         ]
       },
       "country": "PT",
@@ -903,7 +1425,7 @@
       "province": "Tâmega e Sousa",
       "commune": "Teixeira e Teixeiró",
       "firedate": "2026-12-03T13:22:00+01:00",
-      "area_ha": 16,
+      "area_ha": 47,
       "lastupdate": "2026-12-04T14:49:44.170083+01:00",
       "lastfiredate": {}
     },
@@ -1067,204 +1589,6 @@
       "firedate": "2026-12-03T13:22:00+01:00",
       "area_ha": 11,
       "lastupdate": "2026-12-04T07:44:24.536699+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871658,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          26.9581,
-          38.3362
-        ]
-      },
-      "country": "TR",
-      "countryful": "Türkiye",
-      "province": "İzmir",
-      "commune": "N.A.",
-      "firedate": "2026-12-02T11:17:00+01:00",
-      "area_ha": 1,
-      "lastupdate": "2026-12-03T10:55:01.275399+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871657,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          18.0899,
-          45.2475
-        ]
-      },
-      "country": "HR",
-      "countryful": "Hrvatska",
-      "province": "Brodsko-posavska županija",
-      "commune": "Bukovlje",
-      "firedate": "2026-12-01T11:38:00+01:00",
-      "area_ha": 1,
-      "lastupdate": "2026-12-03T10:49:48.868593+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871656,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          -8.428,
-          40.9972
-        ]
-      },
-      "country": "PT",
-      "countryful": "Portugal",
-      "province": "Área Metropolitana do Porto",
-      "commune": "Canedo, Vale e Vila Maior",
-      "firedate": "2026-11-02T13:42:00+01:00",
-      "area_ha": 5,
-      "lastupdate": "2026-12-03T10:43:07.374253+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871655,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          39.0227,
-          48.7675
-        ]
-      },
-      "country": "UA",
-      "countryful": "Ukraine",
-      "province": "N.A.",
-      "commune": "N.A.",
-      "firedate": "2026-10-08T09:49:00+02:00",
-      "area_ha": 64,
-      "lastupdate": "2026-12-03T09:39:32.517433+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871654,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          39.399,
-          48.6107
-        ]
-      },
-      "country": "UA",
-      "countryful": "Ukraine",
-      "province": "N.A.",
-      "commune": "N.A.",
-      "firedate": "2026-10-09T08:54:00+02:00",
-      "area_ha": 29,
-      "lastupdate": "2026-12-03T09:39:32.517433+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871653,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          38.8953,
-          48.3952
-        ]
-      },
-      "country": "UA",
-      "countryful": "Ukraine",
-      "province": "N.A.",
-      "commune": "N.A.",
-      "firedate": "2026-10-12T08:54:00+02:00",
-      "area_ha": 24,
-      "lastupdate": "2026-12-03T09:15:24.668937+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871652,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          38.6999,
-          47.9581
-        ]
-      },
-      "country": "UA",
-      "countryful": "Ukraine",
-      "province": "N.A.",
-      "commune": "N.A.",
-      "firedate": "2026-10-08T10:51:00+02:00",
-      "area_ha": 37,
-      "lastupdate": "2026-12-03T09:12:46.502832+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871651,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          39.0781,
-          47.9576
-        ]
-      },
-      "country": "UA",
-      "countryful": "Ukraine",
-      "province": "N.A.",
-      "commune": "N.A.",
-      "firedate": "2026-10-30T09:00:00+01:00",
-      "area_ha": 33,
-      "lastupdate": "2026-12-03T09:12:46.502832+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871650,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          39.0522,
-          47.9718
-        ]
-      },
-      "country": "UA",
-      "countryful": "Ukraine",
-      "province": "N.A.",
-      "commune": "N.A.",
-      "firedate": "2026-10-27T00:09:00+01:00",
-      "area_ha": 20,
-      "lastupdate": "2026-12-03T09:12:46.502832+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871649,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          39.3238,
-          48.4184
-        ]
-      },
-      "country": "UA",
-      "countryful": "Ukraine",
-      "province": "N.A.",
-      "commune": "N.A.",
-      "firedate": "2026-10-29T09:17:00+01:00",
-      "area_ha": 68,
-      "lastupdate": "2026-12-03T08:34:15.883398+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871648,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          32.5301,
-          46.6269
-        ]
-      },
-      "country": "UA",
-      "countryful": "Ukraine",
-      "province": "N.A.",
-      "commune": "N.A.",
-      "firedate": "2026-10-03T09:43:00+02:00",
-      "area_ha": 35,
-      "lastupdate": "2026-12-03T08:34:15.883398+01:00",
       "lastfiredate": {}
     }
   ]
