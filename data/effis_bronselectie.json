@@ -1,12 +1,66 @@
 {
   "schemaversie": "1.0",
-  "opgehaald_utc": "2026-12-18T11:30:04Z",
-  "brondata_url": "https://api.effis.emergency.copernicus.eu/rest/2/burntareas/current?lastupdate__gte=2026-12-12T00%3A00%3A00&lastupdate__lte=2026-12-18T23%3A59%3A59&ordering=-lastupdate%2C-area_ha&limit=1000",
-  "venster_vanaf": "2026-12-12",
-  "venster_tot_en_met": "2026-12-18",
-  "aantal_records": 62,
+  "opgehaald_utc": "2026-12-19T10:54:56Z",
+  "brondata_url": "https://api.effis.emergency.copernicus.eu/rest/2/burntareas/current?lastupdate__gte=2026-12-13T00%3A00%3A00&lastupdate__lte=2026-12-19T23%3A59%3A59&ordering=-lastupdate%2C-area_ha&limit=1000",
+  "venster_vanaf": "2026-12-13",
+  "venster_tot_en_met": "2026-12-19",
+  "aantal_records": 65,
   "opmerking": "Compacte bronselectie zonder polygonen; de originele EFFIS-response bevat ook volledige brandperimeters.",
   "resultaten": [
+    {
+      "id": 871828,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          19.5394,
+          40.1976
+        ]
+      },
+      "country": "AL",
+      "countryful": "Shqipëria",
+      "province": "Vlorë",
+      "commune": "Vlorë",
+      "firedate": "2026-12-05T11:04:00+01:00",
+      "area_ha": 19,
+      "lastupdate": "2026-12-18T13:31:43.935377+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871827,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          17.4935,
+          44.1298
+        ]
+      },
+      "country": "BA",
+      "countryful": "Bosnia and Herzegovina",
+      "province": "Bugojno",
+      "commune": "N.A.",
+      "firedate": "2026-12-13T11:53:00+01:00",
+      "area_ha": 1,
+      "lastupdate": "2026-12-18T13:29:41.618919+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871826,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          16.1871,
+          38.3894
+        ]
+      },
+      "country": "IT",
+      "countryful": "Italia",
+      "province": "Reggio di Calabria",
+      "commune": "Cinquefrondi",
+      "firedate": "2026-12-15T12:14:00+01:00",
+      "area_ha": 1,
+      "lastupdate": "2026-12-18T13:26:21.621850+01:00",
+      "lastfiredate": {}
+    },
     {
       "id": 871825,
       "centroid": {
@@ -30,8 +84,8 @@
       "centroid": {
         "type": "Point",
         "coordinates": [
-          28.7174,
-          44.7188
+          28.7173,
+          44.7186
         ]
       },
       "country": "RO",
@@ -39,7 +93,7 @@
       "province": "Tulcea",
       "commune": "Ceamurlia de Jos",
       "firedate": "2026-12-09T08:34:00+01:00",
-      "area_ha": 28,
+      "area_ha": 44,
       "lastupdate": "2026-12-17T09:44:41.362060+01:00",
       "lastfiredate": {}
     },
