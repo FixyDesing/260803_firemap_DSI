@@ -1,12 +1,102 @@
 {
   "schemaversie": "1.0",
-  "opgehaald_utc": "2026-12-22T12:52:31Z",
-  "brondata_url": "https://api.effis.emergency.copernicus.eu/rest/2/burntareas/current?lastupdate__gte=2026-12-16T00%3A00%3A00&lastupdate__lte=2026-12-22T23%3A59%3A59&ordering=-lastupdate%2C-area_ha&limit=1000",
-  "venster_vanaf": "2026-12-16",
-  "venster_tot_en_met": "2026-12-22",
-  "aantal_records": 45,
+  "opgehaald_utc": "2026-12-23T12:31:50Z",
+  "brondata_url": "https://api.effis.emergency.copernicus.eu/rest/2/burntareas/current?lastupdate__gte=2026-12-17T00%3A00%3A00&lastupdate__lte=2026-12-23T23%3A59%3A59&ordering=-lastupdate%2C-area_ha&limit=1000",
+  "venster_vanaf": "2026-12-17",
+  "venster_tot_en_met": "2026-12-23",
+  "aantal_records": 50,
   "opmerking": "Compacte bronselectie zonder polygonen; de originele EFFIS-response bevat ook volledige brandperimeters.",
   "resultaten": [
+    {
+      "id": 871864,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          9.0705,
+          42.155
+        ]
+      },
+      "country": "FR",
+      "countryful": "France",
+      "province": "Haute-Corse",
+      "commune": "Vivario",
+      "firedate": "2026-12-09T00:00:00+01:00",
+      "area_ha": 2,
+      "lastupdate": "2026-12-23T08:05:20.490984+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871863,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -8.2533,
+          41.7042
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Cávado",
+      "commune": "Chorense e Monte",
+      "firedate": "2026-12-15T12:57:00+01:00",
+      "area_ha": 1,
+      "lastupdate": "2026-12-23T07:58:39.857461+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871862,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -8.3194,
+          41.6927
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Cávado",
+      "commune": "Balança",
+      "firedate": "2026-12-14T00:00:00+01:00",
+      "area_ha": 2,
+      "lastupdate": "2026-12-22T15:25:27.898635+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871861,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -8.2546,
+          41.7015
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Cávado",
+      "commune": "Chorense e Monte",
+      "firedate": "2026-12-15T12:57:00+01:00",
+      "area_ha": 1,
+      "lastupdate": "2026-12-22T15:24:52.541776+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871860,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -8.26,
+          41.7072
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Cávado",
+      "commune": "Chorense e Monte",
+      "firedate": "2026-12-15T12:57:00+01:00",
+      "area_ha": 26,
+      "lastupdate": "2026-12-22T15:24:19.962085+01:00",
+      "lastfiredate": {}
+    },
     {
       "id": 871859,
       "centroid": {
