@@ -1,12 +1,84 @@
 {
   "schemaversie": "1.0",
-  "opgehaald_utc": "2026-12-23T12:31:50Z",
-  "brondata_url": "https://api.effis.emergency.copernicus.eu/rest/2/burntareas/current?lastupdate__gte=2026-12-17T00%3A00%3A00&lastupdate__lte=2026-12-23T23%3A59%3A59&ordering=-lastupdate%2C-area_ha&limit=1000",
-  "venster_vanaf": "2026-12-17",
-  "venster_tot_en_met": "2026-12-23",
-  "aantal_records": 50,
+  "opgehaald_utc": "2026-12-24T12:40:21Z",
+  "brondata_url": "https://api.effis.emergency.copernicus.eu/rest/2/burntareas/current?lastupdate__gte=2026-12-18T00%3A00%3A00&lastupdate__lte=2026-12-24T23%3A59%3A59&ordering=-lastupdate%2C-area_ha&limit=1000",
+  "venster_vanaf": "2026-12-18",
+  "venster_tot_en_met": "2026-12-24",
+  "aantal_records": 43,
   "opmerking": "Compacte bronselectie zonder polygonen; de originele EFFIS-response bevat ook volledige brandperimeters.",
   "resultaten": [
+    {
+      "id": 871868,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          4.3542,
+          36.4977
+        ]
+      },
+      "country": "DZ",
+      "countryful": "Algeria",
+      "province": "N.A.",
+      "commune": "N.A.",
+      "firedate": "2026-12-16T00:00:00+01:00",
+      "area_ha": 41,
+      "lastupdate": "2026-12-23T14:24:08.824492+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871867,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          4.4689,
+          36.8511
+        ]
+      },
+      "country": "DZ",
+      "countryful": "Algeria",
+      "province": "N.A.",
+      "commune": "N.A.",
+      "firedate": "2026-12-16T00:00:00+01:00",
+      "area_ha": 2,
+      "lastupdate": "2026-12-23T14:23:28.159198+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871866,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          27.0131,
+          41.313
+        ]
+      },
+      "country": "TR",
+      "countryful": "Türkiye",
+      "province": "Tekirdağ",
+      "commune": "N.A.",
+      "firedate": "2026-12-20T11:21:00+01:00",
+      "area_ha": 65,
+      "lastupdate": "2026-12-23T14:21:36.261205+01:00",
+      "lastfiredate": {}
+    },
+    {
+      "id": 871865,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          -8.2323,
+          41.703
+        ]
+      },
+      "country": "PT",
+      "countryful": "Portugal",
+      "province": "Cávado",
+      "commune": "Chorense e Monte",
+      "firedate": "2026-12-15T22:21:00+01:00",
+      "area_ha": 1,
+      "lastupdate": "2026-12-23T14:14:22.322174+01:00",
+      "lastfiredate": {}
+    },
     {
       "id": 871864,
       "centroid": {
@@ -707,204 +779,6 @@
       "firedate": "2026-12-15T12:14:00+01:00",
       "area_ha": 1,
       "lastupdate": "2026-12-18T13:26:21.621850+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871825,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          -2.1349,
-          34.3254
-        ]
-      },
-      "country": "MA",
-      "countryful": "Morocco",
-      "province": "Jerada Banl",
-      "commune": "N.A.",
-      "firedate": "2026-12-10T12:50:00+01:00",
-      "area_ha": 2,
-      "lastupdate": "2026-12-17T09:47:28.752764+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871824,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          28.7173,
-          44.7186
-        ]
-      },
-      "country": "RO",
-      "countryful": "România",
-      "province": "Tulcea",
-      "commune": "Ceamurlia de Jos",
-      "firedate": "2026-12-09T08:34:00+01:00",
-      "area_ha": 44,
-      "lastupdate": "2026-12-17T09:44:41.362060+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871823,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          24.8021,
-          40.9281
-        ]
-      },
-      "country": "EL",
-      "countryful": "Ελλάδα ",
-      "province": "Ξάνθη",
-      "commune": "Τοπική Κοινότητα Ερασμίου",
-      "firedate": "2026-12-05T11:04:00+01:00",
-      "area_ha": 5,
-      "lastupdate": "2026-12-17T09:43:39.337496+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871822,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          20.3408,
-          40.6291
-        ]
-      },
-      "country": "AL",
-      "countryful": "Shqipëria",
-      "province": "Berat",
-      "commune": "Skrapar",
-      "firedate": "2026-12-16T10:57:00+01:00",
-      "area_ha": 3,
-      "lastupdate": "2026-12-17T09:41:23.502624+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871821,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          16.1902,
-          38.3902
-        ]
-      },
-      "country": "IT",
-      "countryful": "Italia",
-      "province": "Reggio di Calabria",
-      "commune": "Mammola",
-      "firedate": "2026-12-15T12:14:00+01:00",
-      "area_ha": 2,
-      "lastupdate": "2026-12-17T09:35:06.879160+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871820,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          9.0718,
-          42.1526
-        ]
-      },
-      "country": "FR",
-      "countryful": "France",
-      "province": "Haute-Corse",
-      "commune": "Vivario",
-      "firedate": "2026-12-09T13:10:00+01:00",
-      "area_ha": 1,
-      "lastupdate": "2026-12-17T09:33:27.412425+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871819,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          9.0736,
-          42.1557
-        ]
-      },
-      "country": "FR",
-      "countryful": "France",
-      "province": "Haute-Corse",
-      "commune": "Vivario",
-      "firedate": "2026-12-09T13:10:00+01:00",
-      "area_ha": 3,
-      "lastupdate": "2026-12-17T09:33:12.652011+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871818,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          9.3542,
-          42.3188
-        ]
-      },
-      "country": "FR",
-      "countryful": "France",
-      "province": "Haute-Corse",
-      "commune": "Pianello",
-      "firedate": "2026-12-12T00:00:00+01:00",
-      "area_ha": 7,
-      "lastupdate": "2026-12-17T09:32:43.545034+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871817,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          6.9834,
-          43.9797
-        ]
-      },
-      "country": "FR",
-      "countryful": "France",
-      "province": "Alpes-Maritimes",
-      "commune": "Rigaud",
-      "firedate": "2026-12-15T11:19:00+01:00",
-      "area_ha": 7,
-      "lastupdate": "2026-12-17T09:30:22.011259+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871816,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          -3.6617,
-          43.2353
-        ]
-      },
-      "country": "ES",
-      "countryful": "España",
-      "province": "Cantabria",
-      "commune": "Ruesga",
-      "firedate": "2026-12-16T02:13:00+01:00",
-      "area_ha": 17,
-      "lastupdate": "2026-12-17T09:27:40.564377+01:00",
-      "lastfiredate": {}
-    },
-    {
-      "id": 871815,
-      "centroid": {
-        "type": "Point",
-        "coordinates": [
-          -6.2725,
-          43.2833
-        ]
-      },
-      "country": "ES",
-      "countryful": "España",
-      "province": "Asturias",
-      "commune": "Belmonte de Miranda",
-      "firedate": "2026-12-15T11:00:00+01:00",
-      "area_ha": 11,
-      "lastupdate": "2026-12-17T09:18:24.756183+01:00",
       "lastfiredate": {}
     }
   ]
